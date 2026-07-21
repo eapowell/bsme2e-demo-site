@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BSMe2e — Demo Site</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Calibri', sans-serif;
+      background: #1B3A2D;
+      color: #F0EDE4;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: #C9A864;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-family: 'Bookman Old Style', 'Georgia', serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 0.75rem;
+      text-align: center;
+    }
+    .subtitle {
+      font-size: 1rem;
+      color: #7AB09A;
+      margin-bottom: 3rem;
+      text-align: center;
+    }
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+      width: 100%;
+      max-width: 900px;
+    }
+    a.card {
+      background: #243F30;
+      border: 1px solid #2E5040;
+      border-radius: 6px;
+      padding: 1.25rem 1.5rem;
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.2s, border-color 0.2s;
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+    a.card:hover {
+      background: #2E5040;
+      border-color: #C9A864;
+    }
+    .card-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #C9A864;
+      color: #1B3A2D;
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .card-text .card-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #FFFFFF;
+      margin-bottom: 0.2rem;
+    }
+    .card-text .card-desc {
+      font-size: 0.85rem;
+      color: #AACCBB;
+    }
+    .footer {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      color: #4A6254;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <p class="eyebrow">BSME2E &nbsp;·&nbsp; EARTH TO ETERNITY</p>
+  <h1>Demo Site</h1>
+  <p class="subtitle">UVU MGMT 6940 Capstone &nbsp;·&nbsp; Market Expansion Consulting Project</p>
+
+  <nav class="nav-grid">
+    <a class="card" href="01-public-home.html">
+      <div class="card-num">01</div>
+      <div class="card-text">
+        <div class="card-title">Public Home</div>
+        <div class="card-desc">Landing page for prospective members</div>
+      </div>
+    </a>
+    <a class="card" href="02-public-journey-map.html">
+      <div class="card-num">02</div>
+      <div class="card-text">
+        <div class="card-title">Journey Map</div>
+        <div class="card-desc">Visual overview of the 8-level framework</div>
+      </div>
+    </a>
+    <a class="card" href="03-path-finder.html">
+      <div class="card-num">03</div>
+      <div class="card-text">
+        <div class="card-title">Path Finder</div>
+        <div class="card-desc">Quiz to identify your starting level</div>
+      </div>
+    </a>
+    <a class="card" href="04-placement-onboarding.html">
+      <div class="card-num">04</div>
+      <div class="card-text">
+        <div class="card-title">Placement & Onboarding</div>
+        <div class="card-desc">Member intake and level placement flow</div>
+      </div>
+    </a>
+    <a class="card" href="05-member-dashboard.html">
+      <div class="card-num">05</div>
+      <div class="card-text">
+        <div class="card-title">Member Dashboard</div>
+        <div class="card-desc">Home base for enrolled members</div>
+      </div>
+    </a>
+    <a class="card" href="06-my-journey.html">
+      <div class="card-num">06</div>
+      <div class="card-text">
+        <div class="card-title">My Journey</div>
+        <div class="card-desc">Personal progress tracker and milestones</div>
+      </div>
+    </a>
+    <a class="card" href="07-passion-project-workspace.html">
+      <div class="card-num">07</div>
+      <div class="card-text">
+        <div class="card-title">Passion Project Workspace</div>
+        <div class="card-desc">Build and manage your Passion Project</div>
+      </div>
+    </a>
+  </nav>
+
+  <p class="footer">BSMe2e Services Corporation &nbsp;·&nbsp; Prototype — not the live product</p>
+</body>
+</html>

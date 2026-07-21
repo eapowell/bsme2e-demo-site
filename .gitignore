@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Office temp files
+~$*.docx
+*.tmp
+
+# Logos (docx format — not needed for the web site)
+*.docx
